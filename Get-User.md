@@ -1,1 +1,1 @@
-Welcome to the api wiki!
+Get User
