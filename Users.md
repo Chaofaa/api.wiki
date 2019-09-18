@@ -59,6 +59,16 @@ Create user & create token for user
  "password": "randomPassword"  
 }
 ```
+### Response
+* **Code** `200`
+* **Headers** `Content-Type: application/json`
+* **Body**
+```
+{
+ "success": true,
+ "token": "someverybigtokenhere"
+}
+```
 
 ## Logout User
 Logout user, unvalidate user token.
@@ -68,6 +78,16 @@ Logout user, unvalidate user token.
 `Accept: application/json`  
 `Content-Type: application/json`   
 `Authorization: "Bearer heregoesBigToken"`
+### Response
+* **Code** `200`
+* **Headers** `Content-Type: application/json`
+* **Body**
+```
+{
+ "success": true,
+ "message": "Token successfully unvalidated"
+}
+```
 
 ## Get User
 Return user info
@@ -77,6 +97,28 @@ Return user info
 `Accept: application/json`  
 `Content-Type: application/json`  
 `Authorization: "Bearer heregoesBigToken"`
+### Response
+* **Code** `200`
+* **Headers** `Content-Type: application/json`
+* **Body**
+```
+{
+ "success": true,
+ "user": {
+     "user_id": "f5d84507-0426-4e74-a6b1-78dd0fb00e43",
+     "first_name": "John",
+     "last_name": "Doe",
+     "email": "example@email.com",
+     "avatar_img_url": "some link" | null,
+     "group": {
+         "group_id": "ff5315ea-3e09-4f1f-a5a7-e04a34ed8ecd",
+         "name": "Free Users"
+     },
+     "created_at": "Y-m-d H:i:s",
+     "updated_at": "Y-m-d H:i:s"
+ }
+}
+```
 
 ## Update User
 Update user info
@@ -95,6 +137,29 @@ Update user info
  "password": "randomPassword"   
 }
 ```
+### Response
+* **Code** `200`
+* **Headers** `Content-Type: application/json`
+* **Body**
+```
+{
+ "success": true,
+ "user": {
+     "user_id": "f5d84507-0426-4e74-a6b1-78dd0fb00e43",
+     "first_name": "John",
+     "last_name": "Doe",
+     "email": "example@email.com",
+     "avatar_img_url": "some link" | null,
+     "group": {
+         "group_id": "ff5315ea-3e09-4f1f-a5a7-e04a34ed8ecd",
+         "name": "Free Users"
+     },
+     "created_at": "Y-m-d H:i:s",
+     "updated_at": "Y-m-d H:i:s"
+ }
+}
+```
+
 ## Upload Avatar
 Upload avatar to user profile. If profile have avatar -> change to new.
 * **URL** `https://api.example.com/user/upload-avatar`
@@ -109,6 +174,16 @@ Upload avatar to user profile. If profile have avatar -> change to new.
  "avatar": File,      
 }
 ```
+### Response
+* **Code** `200`
+* **Headers** `Content-Type: application/json`
+* **Body**
+```
+{
+ "success": true,
+ "avatar_img_url": "some link"
+}
+```
 ## Remove Avatar
 Remove avatar from user profile.
 * **URL** `https://api.example.com/user/remove-avatar`
@@ -117,3 +192,12 @@ Remove avatar from user profile.
 `Accept: application/json`  
 `Content-Type: application/json`   
 `Authorization: "Bearer heregoesBigToken"`
+### Response 
+* **Code** `200`
+* **Headers** `Content-Type: application/json`
+* **Body** 
+```
+{
+ "success": true
+}
+```
