@@ -2,11 +2,11 @@
 create new model
 * **URL** `https://api.example.com/model/create`
 * **Method** `POST`
-* **Headers**
-`Accept: application/json`
-`Content-Type: application/json`
-`Authorization: "Bearer heregoesBigToken"`
-* **Body**
+* **Headers**   
+`Accept: application/json`   
+`Content-Type: application/json`   
+`Authorization: "Bearer heregoesBigToken"`   
+* **Body**   
 ```
 {
  "name": "Test model",
@@ -17,7 +17,7 @@ create new model
 ### Response
 * **Code** `200`
 * **Headers** `Content-Type: application/json`
-* **Body**
+* **Body**   
 ```
 {
  "success": true,
@@ -35,10 +35,10 @@ create new model
 Delete model
 * **URL** `https://api.example.com/model/delete`
 * **Method** `POST`
-* **Headers**
-`Accept: application/json`
-`Content-Type: application/json`
-`Authorization: "Bearer heregoesBigToken"`
+* **Headers**   
+`Accept: application/json`   
+`Content-Type: application/json`   
+`Authorization: "Bearer heregoesBigToken"`   
 * **Body**
 ```
 {
@@ -48,7 +48,7 @@ Delete model
 ### Response
 * **Code** `200`
 * **Headers** `Content-Type: application/json`
-* **Body**
+* **Body**   
 ```
 {
  "success": true
@@ -59,14 +59,14 @@ Delete model
 Return list of all user models
 * **URL** `https://api.example.com/model/list`
 * **Method** `POST`
-* **Headers**
-`Accept: application/json`
-`Content-Type: application/json`
-`Authorization: "Bearer heregoesBigToken"`
+* **Headers**   
+`Accept: application/json`   
+`Content-Type: application/json`   
+`Authorization: "Bearer heregoesBigToken"`   
 ### Response
 * **Code** `200`
 * **Headers** `Content-Type: application/json`
-* **Body**
+* **Body**   
 ```
 {
  "success": true,
