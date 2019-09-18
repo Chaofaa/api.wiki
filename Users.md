@@ -12,6 +12,36 @@ Login user, create token for user.
  "password": "randomPassword"   
 }
 ```
+### Response
+* **Code** `200`
+* **Headers** `Content-Type: application/json`
+* **Body** 
+```
+{
+ "success": true,
+ "token": "someverybigtokenhere"
+}
+```
+_OR_
+* **Code** `422`
+* **Headers** `Content-Type: application/json`
+* **Body**
+```
+{
+ "success": false,
+ "message": "Email or Password is incorect"
+}
+```
+_OR_
+* **Code** `401`
+* **Headers** `Content-Type: application/json`
+* **Body**
+```
+{
+ "success": false,
+ "message": "Bad request"
+}
+```
 
 ## Register User
 Create user & create token for user
@@ -36,7 +66,8 @@ Logout user, unvalidate user token.
 * **Method** `POST`
 * **Headers**  
 `Accept: application/json`  
-`Content-Type: application/json`
+`Content-Type: application/json`   
+`Authorization: "Bearer heregoesBigToken"`
 
 ## Get User
 Return user info
@@ -44,7 +75,8 @@ Return user info
 * **Method** `GET`
 * **Headers**  
 `Accept: application/json`  
-`Content-Type: application/json`
+`Content-Type: application/json`  
+`Authorization: "Bearer heregoesBigToken"`
 
 ## Update User
 Update user info
@@ -52,7 +84,8 @@ Update user info
 * **Method** `POST`
 * **Headers**  
 `Accept: application/json`  
-`Content-Type: application/json`
+`Content-Type: application/json`   
+`Authorization: "Bearer heregoesBigToken"`
 * **Body**  
 ```
 {    
@@ -68,7 +101,8 @@ Upload avatar to user profile. If profile have avatar -> change to new.
 * **Method** `POST`
 * **Headers**  
 `Accept: application/json`  
-`Content-Type: application/json`
+`Content-Type: application/json`  
+`Authorization: "Bearer heregoesBigToken"`
 * **Body**  
 ```
 {    
@@ -81,4 +115,5 @@ Remove avatar from user profile.
 * **Method** `POST`
 * **Headers**  
 `Accept: application/json`  
-`Content-Type: application/json`
+`Content-Type: application/json`   
+`Authorization: "Bearer heregoesBigToken"`
