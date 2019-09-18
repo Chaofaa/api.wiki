@@ -1,2 +1,2 @@
-Users endpoits: [link](https://github.com/Chaofaa/api/wiki/Users)
-Models endpoits: [link](https://github.com/Chaofaa/api/wiki/Models)
+* **Users endpoits**: [open](https://github.com/Chaofaa/api/wiki/Users)   
+* **Models endpoits**: [open](https://github.com/Chaofaa/api/wiki/Models)   
