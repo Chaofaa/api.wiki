@@ -12,6 +12,7 @@ create new project
  "name": "New project",
  "status": "complete" | "incomplete",
  "published": true | false,
+ "model_id": "ac84fda7-f30d-4a9d-92cf-bc16c6a65d5e" | null,
  "settings": {
      "model_position": "",
      "model_rotation": "",
@@ -35,6 +36,7 @@ create new project
      "status": true | false,
      "publication_date": "Y-m-d H:i:s" | null,
      "identify_string": "85c3e4fac0ba4d85519978fdc3d1d9be",
+     "model_id": "ac84fda7-f30d-4a9d-92cf-bc16c6a65d5e" | null,
      "settings": {
          "model_position": "",
          "model_rotation": "",
@@ -64,6 +66,7 @@ update existing project
   "name": "New project updated",
   "status": "complete" | "incomplete",
   "published": true | false,
+  "model_id": "ac84fda7-f30d-4a9d-92cf-bc16c6a65d5e" | null,
   "settings": {
       "model_position": "",
       "model_rotation": "",
@@ -87,6 +90,7 @@ update existing project
      "status": true | false,
      "publication_date": "Y-m-d H:i:s" | null,
      "identify_string": "85c3e4fac0ba4d85519978fdc3d1d9be",
+     "model_id": "ac84fda7-f30d-4a9d-92cf-bc16c6a65d5e" | null,
      "settings": {
          "model_position": "",
          "model_rotation": "",
@@ -146,6 +150,7 @@ Return list of all user projects
          "status": true | false,
          "publication_date": "Y-m-d H:i:s" | null,
          "identify_string": "85c3e4fac0ba4d85519978fdc3d1d9be",
+         "model_id": "ac84fda7-f30d-4a9d-92cf-bc16c6a65d5e" | null,
          "settings": {
              "model_position": "",
              "model_rotation": "",
@@ -163,6 +168,7 @@ Return list of all user projects
          "status": true | false,
          "publication_date": "Y-m-d H:i:s" | null,
          "identify_string": "85c3e4fac0ba4d85519978fdc3d1d9be",
+         "model_id": "ac84fda7-f30d-4a9d-92cf-bc16c6a65d5e" | null,
          "settings": {
              "model_position": "",
              "model_rotation": "",
