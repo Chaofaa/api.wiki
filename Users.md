@@ -57,6 +57,7 @@ Create user & create token for user
  "last_name": "Doe",
  "email": "test@email.com",
  "password": "randomPassword"  
+ "accept_gdpr": true
 }
 ```
 ### Response
@@ -114,6 +115,7 @@ Return user info
          "group_id": "ff5315ea-3e09-4f1f-a5a7-e04a34ed8ecd",
          "name": "Free Users"
      },
+     "accept_gdpr": true,
      "created_at": "Y-m-d H:i:s",
      "updated_at": "Y-m-d H:i:s"
  }
@@ -154,6 +156,7 @@ Update user info
          "group_id": "ff5315ea-3e09-4f1f-a5a7-e04a34ed8ecd",
          "name": "Free Users"
      },
+     "accept_gdpr": true,
      "created_at": "Y-m-d H:i:s",
      "updated_at": "Y-m-d H:i:s"
  }
