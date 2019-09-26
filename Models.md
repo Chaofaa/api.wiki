@@ -31,6 +31,40 @@ create new model
  }
 }
 ```
+## Update Model
+update existing model
+* **URL** `https://api.example.com/model/update`
+* **Method** `POST`
+* **Headers**   
+`Accept: application/json`   
+`Content-Type: application/json`   
+`Authorization: "Bearer heregoesBigToken"`   
+* **Body**   
+```
+{
+ "model_id": "ff5315ea-3e09-4f1f-a5a7-e04a34ed8ecd",
+ "name": "Test model",
+ "file": File,
+ "preview_img": File
+}
+```
+### Response
+* **Code** `200`
+* **Headers** `Content-Type: application/json`
+* **Body**   
+```
+{
+ "success": true,
+ "model": {
+     "model_id": "ff5315ea-3e09-4f1f-a5a7-e04a34ed8ecd",
+     "name": "Test model",
+     "file_url": "some link" | null,
+     "preview_img_url": "some link" | null,
+     "created_at: "Y-m-d H:i:s",
+     "updated_at": "Y-m-d H:i:s"
+ }
+}
+```
 ## Delete Model
 Delete model
 * **URL** `https://api.example.com/model/delete`
