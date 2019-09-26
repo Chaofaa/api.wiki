@@ -57,7 +57,6 @@ Create user & create token for user
  "last_name": "Doe",
  "email": "test@email.com",
  "password": "randomPassword"  
- "accept_gdpr": true
 }
 ```
 ### Response
@@ -67,7 +66,33 @@ Create user & create token for user
 ```
 {
  "success": true,
+ "message": "Check your email to complete registration",
  "token": "someverybigtokenhere"
+}
+```
+
+## Complete Registration
+Check email verification code
+* **URL** `https://api.example.com/complete-register`
+* **Method** `POST`
+* **Headers**  
+`Accept: application/json`  
+`Content-Type: application/json`   
+`Authorization: "Bearer heregoesBigToken"`
+* **Body**  
+```
+{    
+ "email_token": "email token....",   
+}
+```
+### Response
+* **Code** `200`
+* **Headers** `Content-Type: application/json`
+* **Body**
+```
+{
+ "success": true,
+ "message": "Your account now active."
 }
 ```
 
@@ -115,7 +140,7 @@ Return user info
          "group_id": "ff5315ea-3e09-4f1f-a5a7-e04a34ed8ecd",
          "name": "Free Users"
      },
-     "accept_gdpr": true,
+     "email_verified_at": "Y-m-d H:i:s",   	
      "created_at": "Y-m-d H:i:s",
      "updated_at": "Y-m-d H:i:s"
  }
@@ -156,7 +181,7 @@ Update user info
          "group_id": "ff5315ea-3e09-4f1f-a5a7-e04a34ed8ecd",
          "name": "Free Users"
      },
-     "accept_gdpr": true,
+     "email_verified_at": "Y-m-d H:i:s",   
      "created_at": "Y-m-d H:i:s",
      "updated_at": "Y-m-d H:i:s"
  }
